@@ -81,7 +81,7 @@ jobs:
 
       - name: Grok Inventory
         if: ${{ steps.plan.outputs.cursor-inventory == 'true' }}
-        uses: docker://public.ecr.aws/l7o7z1g8/actions/assets-cursor:117eaeb986b6f0d9f9ffe8c64b8163dcd7e91222
+        uses: docker://public.ecr.aws/l7o7z1g8/actions/assets-cursor:e6c8e8633dedd709d2781ff96161edadf3f089eb
         env:
           ACCOUNT_CREDENTIALS: ${{ steps.plan.outputs.account_credentials}}
           EXECUTION_ROLE: "MASTER"
@@ -89,7 +89,7 @@ jobs:
 
       - name: Grok Metadata
         if: ${{ steps.plan.outputs.cursor-decorator == 'true' }}
-        uses: docker://public.ecr.aws/l7o7z1g8/actions/assets-cursor:117eaeb986b6f0d9f9ffe8c64b8163dcd7e91222
+        uses: docker://public.ecr.aws/l7o7z1g8/actions/assets-cursor:e6c8e8633dedd709d2781ff96161edadf3f089eb
         env:
           ACCOUNT_CREDENTIALS: ${{ steps.plan.outputs.account_credentials}}
           EXECUTION_ROLE: "DECORATOR"
